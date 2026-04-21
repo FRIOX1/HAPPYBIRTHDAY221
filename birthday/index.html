@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Bash 🎂</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>🎂 Birthday Bash</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#music">Music</a>
+      <a href="#game">Game</a>
+      <a href="#countdown">Countdown</a>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION -->
+  <section id="home" class="hero">
+    <h2>Happy Birthday Niiga! 🎉</h2>
+    <p>Let's celebrate this special day together!</p>
+    <button id="start-btn">Start the Celebration! 🎂</button>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery">
+    <h2>📸 Memory Gallery</h2>
+    <div class="grid">
+      <img src="images/couple1.jpg" alt="memory 1" />
+      <img src="images/couple2.png" alt="memory 2" />
+      <img src="images/couple3.png" alt="memory 3" />
+    </div>
+  </section>
+
+  <!-- MUSIC PLAYER -->
+  <section id="music" class="music">
+    <h2>🎵 Birthday Playlist</h2>
+    <audio id="audio-player" controls>
+      <source src="music/birthday.mp3" type="audio/mpeg" />
+      Your browser does not support audio playback.
+    </audio>
+
+    <div class="playlist">
+      <button onclick="playSong('music/birthday.mp3')">🎂 Happy Birthday Song</button>
+      <button onclick="playSong('music/celebration.mp3')">🎈 Celebration Time</button>
+      <button onclick="playSong('music/party.mp3')">🎊 Party Anthem</button>
+    </div>
+  </section>
+
+  <!-- SIMPLE GAME -->
+  <section id="game" class="game">
+    <h2>🧩 Birthday Puzzle Challenge</h2>
+    <p>Can you solve this cute puzzle?</p>
+    <canvas id="puzzleCanvas" width="300" height="300"></canvas>
+    <button id="shuffle">Shuffle Puzzle</button>
+  </section>
+
+  <!-- COUNTDOWN SECTION -->
+  <section id="countdown" class="countdown">
+    <h2>🎁 Countdown to Birthday Party</h2>
+    <div id="timer"></div>
+  </section>
+
+  <footer>Made WITH SAMA NG LOOB KASI WLA AKO GIFT HAHA </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

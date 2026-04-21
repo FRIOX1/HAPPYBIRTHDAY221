@@ -1,0 +1,92 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffe6f2;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+header {
+  background: white;
+  padding: 10px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  color: #ff66b3;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.hero {
+  background: pink url('images/cake.png') no-repeat center bottom;
+  padding: 100px 20px;
+  color: #000;
+}
+
+button {
+  background: linear-gradient(45deg, #ff66b3, #66ccff);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.gallery {
+  padding: 50px;
+  background: #fff;
+}
+
+.gallery .grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 180px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.music {
+  padding: 60px 20px;
+  background: #f9f0ff;
+}
+
+.playlist button {
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.game {
+  padding: 60px 20px;
+  background: #fffaf2;
+}
+
+#puzzleCanvas {
+  border: 2px solid #ff66b3;
+  border-radius: 10px;
+  margin: 15px auto;
+}
+
+.countdown {
+  padding: 60px;
+  background: #e5f7ff;
+  font-size: 24px;
+}
+
+footer {
+  background: white;
+  padding: 15px;
+  color: #555;
+}
